@@ -1,0 +1,125 @@
+# Kid Dreams Big — Design System
+
+---
+
+## Typography
+
+### Display Font: Playfair Display (→ Tiempos Headline Black)
+
+**Playfair Display** (Black 900, normal + italic) is loaded via `next/font/google` as a free production-ready stand-in for Tiempos Headline Black. Both are high-contrast transitional serifs with similar optical weight at large sizes.
+
+**Upgrade path:** swap to `next/font/local` with licensed Tiempos Headline Black WOFF2 files — one variable swap in `app/layout.tsx`, zero component changes needed (both map to `--font-display` and the `font-display` Tailwind class).
+
+**Usage rules:**
+- Always at `font-black` (900) weight
+- Mix `normal` and `italic` for rhythm — italic carries more attitude, use it for taglines and editorial moments
+- Size: never below `1.5rem` for display font; prefer `clamp()` for responsive sizing
+- Color: `text-bone` on dark backgrounds — never pure white
+
+### Mono Font: JetBrains Mono
+
+Used for all UI chrome: labels, product numbers, prices, navigation, form elements, metadata. Creates a technical, utilitarian contrast against the display serif.
+
+**Usage rules:**
+- Always `uppercase`
+- Always with `tracking-[0.15em]` or more
+- Sizes: `text-[10px]` for metadata labels, `text-xs` for navigation and prices, `text-sm` for CTAs
+- Color: `text-mid-grey` for secondary info, `text-bone` for primary
+
+### Body Font: Inter
+
+Used only for paragraph text (descriptions, brand story, about page). Neutral and highly legible at small sizes.
+
+**Usage rules:**
+- `text-sm` or `text-base`
+- `leading-relaxed`
+- Color: `text-mid-grey` — body text is never bone or white, it recedes
+
+---
+
+## The Star — System Element
+
+The red star (`/public/brand/star.svg`) is the primary brand mark. It is used across every section of the site and functions as a bullet point, separator, logo, and attention anchor.
+
+### Rules
+- **Always use the SVG file** via `<Image>` (`next/image`) or `<img>`. Never use a CSS star character (`★`), HTML entity, or Unicode — the hand-drawn imperfection of the SVG is the brand.
+- The `★` character may appear only in plain-text contexts where SVG cannot be rendered (e.g. inside `<title>`, `<meta>`, markdown).
+- **Never recolor** the star. It is always `#E63027` (brand-red), as defined inside the SVG fill.
+- The `StarIcon` component wraps the SVG with optional `animate-star-pulse` for living/breathing moments.
+
+### Size Scale
+| Size | Usage |
+|------|-------|
+| `10px` | Inline list bullets (InquiryOverlay links) |
+| `14px` | Hero CTA |
+| `16px` | Section headers, about values |
+| `20px` | Section headings |
+| `28px` | Navigation (logo + inquiry button) |
+| `40px` | Footer |
+| `48px` | About page end mark |
+
+---
+
+## Motion
+
+### Easing Curve
+All transitions use `cubic-bezier(0.65, 0, 0.35, 1)` — a strong ease-in-out that reads as deliberate and confident. Never use linear for UI transitions.
+
+In Tailwind config: `ease-brand`
+In Framer Motion: `ease: [0.65, 0, 0.35, 1]`
+
+### Duration Scale
+| Context | Duration |
+|---------|----------|
+| Page entrance (`template.tsx`) | 600ms |
+| Hover transitions (color, opacity) | 300–400ms |
+| Framer Motion panel/overlay | 300ms |
+| Image crossfade (ProductCard) | 400ms |
+| Polaroid entrance stagger | 80ms per item, 700ms each |
+| Marquee | 40s linear infinite |
+| Star pulse | 4s |
+| Blink | 1.5s step-end |
+
+### Motion Principles
+- Page transitions: `opacity 0→1`, `y: 12→0` — subtle, not theatrical
+- Stagger: always 80ms between siblings
+- Hover: never scale above `1.08` to keep things editorial
+- Marquee: must be seamless — the strip contains 8× the text so the loop is invisible
+
+---
+
+## Color
+
+### Palette
+| Token | Hex | Use |
+|-------|-----|-----|
+| `ink` | `#000000` | Page background — always |
+| `bone` | `#F5F1EA` | Primary text, borders, CTA backgrounds on hover |
+| `brand-red` | `#E63027` | Star, active states, sold-out banners, hover accents |
+| `mid-grey` | `#8A8A8A` | Secondary text, labels, muted UI |
+
+### Rules
+- **`#FFFFFF` is never used.** `bone` (`#F5F1EA`) is the closest thing to white in the system — it reads warmer and less harsh.
+- **Brand-red is accent-only.** Never use it as a full section background or large fill. Red appears on: the star SVG, active nav links, sold-out banners, hover states on links.
+- **Background is always `ink`.** No section or component should have a light/bone background — everything floats on black.
+- `mid-grey` fades information into the background. Primary content is `bone`. Secondary metadata is `mid-grey`. Never use grey for anything that needs to be acted upon.
+
+---
+
+## Placeholder Strategy
+
+All product images use `url: 'placeholder:PRODUCT 001 · FRONT'` format in `lib/mock-data.ts`.
+
+### How It Works
+- `isPlaceholder(url: string): boolean` — returns `true` if url is empty or starts with `placeholder:`
+- `getPlaceholderLabel(url: string): string` — strips the prefix and returns the label
+- `<PlaceholderImage label={...} />` renders a `#111111` `div` with the label in mono text — no external image requests, no broken images, pure CSS
+
+### Swapping to Real Photos
+1. Upload image to Supabase Storage
+2. Update `url` in `product_images` table to the full public URL
+3. The `isPlaceholder` check will return `false` and `<Image>` from `next/image` will render instead
+4. No component changes needed — the pattern is fully automatic
+
+### Why `#111111` for placeholders
+Slightly lighter than the `#000000` page background so placeholder image areas are perceptible as image containers. Dark enough that the site feels intentional, not broken.
