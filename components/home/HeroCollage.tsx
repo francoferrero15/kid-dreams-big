@@ -160,7 +160,7 @@ export function HeroCollage() {
         transition={{ delay: 0.5, duration: 0.8, ease: [0.65, 0, 0.35, 1] }}
       >
         <div
-          className="text-bone leading-[0.88]"
+          className="text-bone leading-[0.88] whitespace-nowrap [text-shadow:0_2px_24px_rgba(0,0,0,0.65)]"
           style={{ fontSize: 'clamp(2.2rem, 6vw, 7.5rem)' }}
         >
           <div className="font-display font-black uppercase">DESIGNED</div>
