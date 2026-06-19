@@ -10,6 +10,7 @@ interface PolaroidDef {
   imagePath: string
   className: string
   rotate: number
+  slug: string
 }
 
 const polaroids: PolaroidDef[] = [
@@ -18,48 +19,56 @@ const polaroids: PolaroidDef[] = [
     imagePath: '/products/hoodie-stripe.jpg',
     className: 'top-[6%] right-[28%] w-[130px] md:w-[175px] z-[10]',
     rotate: -3,
+    slug: 'stripe-zip-hoodie',
   },
   {
     label: 'PHOTO 02',
     imagePath: '/products/tee-champion.jpg',
     className: 'top-[1%] right-[7%] w-[125px] md:w-[165px] z-[20]',
     rotate: 5,
+    slug: 'champion-ba-tee',
   },
   {
     label: 'PHOTO 03',
     imagePath: '/products/hoodie-star.jpg',
     className: 'top-[3%] right-[-2%] w-[145px] md:w-[190px] z-[15]',
     rotate: -2,
+    slug: 'star-knit-hoodie',
   },
   {
     label: 'PHOTO 04',
     imagePath: '/products/hoodie-wagwan.jpg',
     className: 'top-[32%] right-[0%] w-[135px] md:w-[178px] z-[12]',
     rotate: 4,
+    slug: 'wagwan-knit-hoodie',
   },
   {
     label: 'PHOTO 05',
     imagePath: '/products/tee-white.jpg',
     className: 'top-[20%] right-[22%] w-[115px] md:w-[155px] z-[18]',
     rotate: -5,
+    slug: 'seoul-dutch-white-ls',
   },
   {
     label: 'PHOTO 06',
     imagePath: '/products/tee-blue.jpg',
     className: 'top-[44%] right-[13%] w-[155px] md:w-[205px] z-[25]',
     rotate: 6,
+    slug: 'seoul-dutch-blue-ls',
   },
   {
     label: 'PHOTO 07',
     imagePath: '/products/tee-pink.jpg',
     className: 'bottom-[16%] right-[27%] w-[128px] md:w-[168px] z-[14]',
     rotate: -3,
+    slug: 'bailamos-pink-ls',
   },
   {
     label: 'PHOTO 08',
     imagePath: '/products/hoodie-stripe.jpg',
     className: 'bottom-[6%] right-[4%] w-[120px] md:w-[158px] z-[16]',
     rotate: 2,
+    slug: 'stripe-zip-hoodie',
   },
 ]
 
@@ -84,7 +93,11 @@ function PolaroidFrame({ def }: { def: PolaroidDef }) {
   const [imgError, setImgError] = useState(false)
 
   return (
-    <div className="border-[10px] md:border-[12px] border-bone shadow-2xl">
+    <Link
+      href={`/shop/${def.slug}`}
+      aria-label={`Ver producto — ${def.label}`}
+      className="block border-[10px] md:border-[12px] border-bone shadow-2xl transition-transform duration-[400ms] ease-[cubic-bezier(0.65,0,0.35,1)] hover:scale-[1.05] hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(0,0,0,0.6)]"
+    >
       <div className="aspect-[3/4] relative overflow-hidden">
         {!imgError ? (
           /* eslint-disable-next-line @next/next/no-img-element */
@@ -103,7 +116,7 @@ function PolaroidFrame({ def }: { def: PolaroidDef }) {
           {def.label}
         </span>
       </div>
-    </div>
+    </Link>
   )
 }
 
@@ -161,11 +174,11 @@ export function HeroCollage() {
         transition={{ delay: 1.0, duration: 0.6, ease: [0.65, 0, 0.35, 1] }}
       >
         <Link
-          href="#showcase"
+          href="/shop?drop=new"
           className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.3em] text-bone hover:text-brand-red transition-colors duration-[400ms]"
         >
-          <span className="animate-blink">↓</span>
-          <span>NEW DROP</span>
+          <span className="animate-blink">★</span>
+          <span>VER TODA LA ROPA</span>
           <StarIcon size={14} animate />
         </Link>
       </motion.div>

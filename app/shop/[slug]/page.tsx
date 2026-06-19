@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getProductBySlug, getRelatedProducts } from '@/lib/products'
 import { ProductGallery } from '@/components/shop/ProductGallery'
@@ -27,6 +28,15 @@ export default async function ProductPage({ params }: ProductPageProps) {
   return (
     <div className="pt-14 min-h-screen">
       <div className="px-4 md:px-8 py-12 max-w-7xl mx-auto">
+        {/* Back to shop */}
+        <Link
+          href="/shop?drop=new"
+          className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.3em] text-mid-grey hover:text-brand-red transition-colors duration-[400ms] mb-6"
+        >
+          <span>←</span>
+          <span>VOLVER A TODA LA ROPA</span>
+        </Link>
+
         {/* Breadcrumb */}
         <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-mid-grey mb-8">
           <span>★ {product.drop_name ?? 'NEW IN'}</span>

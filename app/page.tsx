@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { HeroCollage } from '@/components/home/HeroCollage'
-import { ProductShowcase } from '@/components/home/ProductShowcase'
 
 export const metadata: Metadata = {
   title: 'Kid Dreams Big',
@@ -8,10 +7,5 @@ export const metadata: Metadata = {
 }
 
 export default function HomePage() {
-  return (
-    <>
-      <HeroCollage />
-      <ProductShowcase />
-    </>
-  )
+  return <HeroCollage />
 }
