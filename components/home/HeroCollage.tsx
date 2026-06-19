@@ -122,15 +122,18 @@ function PolaroidFrame({ def }: { def: PolaroidDef }) {
 
 export function HeroCollage() {
   return (
-    <section className="relative w-full h-screen min-h-[600px] overflow-hidden bg-ink">
+    <section className="relative w-full h-[100svh] min-h-[600px] overflow-hidden bg-ink">
       {/* Film grain */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none z-[1]">
         <div className="grain-overlay" />
       </div>
 
+      {/* Width-capped, centered composition so it stays tight on large/ultrawide screens */}
+      <div className="relative h-full w-full max-w-[1700px] mx-auto">
+
       {/* Polaroids — all clustered right half */}
       <motion.div
-        className="absolute inset-0 z-[2]"
+        className="absolute inset-0 z-[2] opacity-60 md:opacity-100"
         variants={containerVariants}
         initial="hidden"
         animate="visible"
@@ -146,10 +149,12 @@ export function HeroCollage() {
         ))}
       </motion.div>
 
-      {/* Manifesto text — left side, clear of polaroids */}
+      {/* Mobile legibility scrim over the polaroids (desktop keeps text on the clear left half) */}
+      <div className="absolute inset-0 z-[2] bg-gradient-to-r from-ink/90 via-ink/45 to-transparent md:hidden pointer-events-none" />
+
+      {/* Manifesto text — full width on mobile, left half on desktop */}
       <motion.div
-        className="absolute inset-0 z-[3] flex flex-col justify-center px-6 md:px-14 pointer-events-none"
-        style={{ maxWidth: '55%' }}
+        className="absolute inset-0 z-[3] flex flex-col justify-center px-6 md:px-14 pointer-events-none w-full md:max-w-[55%]"
         initial={{ opacity: 0, x: -16 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 0.5, duration: 0.8, ease: [0.65, 0, 0.35, 1] }}
@@ -182,6 +187,8 @@ export function HeroCollage() {
           <StarIcon size={14} animate />
         </Link>
       </motion.div>
+
+      </div>
     </section>
   )
 }
