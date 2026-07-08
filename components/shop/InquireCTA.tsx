@@ -1,4 +1,5 @@
 'use client'
+import { StarIcon } from '@/components/ui/StarIcon'
 
 interface InquireCTAProps {
   productName: string
@@ -26,7 +27,7 @@ export function InquireCTA({ productName, productNumber, isSoldOut }: InquireCTA
       rel="noopener noreferrer"
       className="flex items-center justify-center gap-3 border border-bone px-8 py-4 font-mono text-sm text-bone uppercase tracking-widest hover:bg-bone hover:text-ink transition-all duration-[400ms] ease-brand"
     >
-      <img src="/brand/star.svg" alt="" className="w-4 h-4" />
+      <StarIcon size={16} />
       INQUIRE
     </a>
   )

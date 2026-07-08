@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { StarIcon } from '@/components/ui/StarIcon'
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -27,10 +28,9 @@ export default function ContactPage() {
             rel="noopener noreferrer"
             className="group flex items-center gap-4 text-bone hover:text-brand-red transition-colors duration-[400ms] ease-brand"
           >
-            <img
-              src="/brand/star.svg"
-              alt="★"
-              className="w-6 h-6 shrink-0 group-hover:scale-110 transition-transform duration-300"
+            <StarIcon
+              size={24}
+              className="shrink-0 group-hover:scale-110 transition-transform duration-300"
             />
             <span
               className="font-display italic font-black leading-none"
@@ -46,10 +46,9 @@ export default function ContactPage() {
             rel="noopener noreferrer"
             className="group flex items-center gap-4 text-bone hover:text-brand-red transition-colors duration-[400ms] ease-brand"
           >
-            <img
-              src="/brand/star.svg"
-              alt="★"
-              className="w-6 h-6 shrink-0 group-hover:scale-110 transition-transform duration-300"
+            <StarIcon
+              size={24}
+              className="shrink-0 group-hover:scale-110 transition-transform duration-300"
             />
             <span
               className="font-display italic font-black leading-none"
@@ -63,10 +62,9 @@ export default function ContactPage() {
             href="mailto:[EMAIL]"
             className="group flex items-center gap-4 text-bone hover:text-brand-red transition-colors duration-[400ms] ease-brand"
           >
-            <img
-              src="/brand/star.svg"
-              alt="★"
-              className="w-6 h-6 shrink-0 group-hover:scale-110 transition-transform duration-300"
+            <StarIcon
+              size={24}
+              className="shrink-0 group-hover:scale-110 transition-transform duration-300"
             />
             <span
               className="font-display italic font-black leading-none"
