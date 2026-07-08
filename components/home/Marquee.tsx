@@ -1,3 +1,5 @@
+import { StarIcon } from '@/components/ui/StarIcon'
+
 export function Marquee() {
   const text = 'DESIGNED FOR THOSE WHO REFUSE TO DREAM SMALL'
   const items = Array(8).fill(text)
@@ -10,7 +12,7 @@ export function Marquee() {
             <span className="font-mono text-xs uppercase tracking-[0.3em] text-mid-grey px-8">
               {t}
             </span>
-            <img src="/brand/star.svg" alt="★" className="w-4 h-4 opacity-60" />
+            <StarIcon size={16} className="opacity-60" />
           </span>
         ))}
       </div>

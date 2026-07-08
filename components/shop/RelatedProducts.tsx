@@ -1,5 +1,6 @@
 'use client'
 import type { ProductWithImages } from '@/lib/types'
+import { StarIcon } from '@/components/ui/StarIcon'
 import { ProductCard } from './ProductCard'
 
 interface RelatedProductsProps {
@@ -12,7 +13,7 @@ export function RelatedProducts({ products }: RelatedProductsProps) {
   return (
     <section className="border-t border-mid-grey/10 pt-16 mt-16">
       <div className="flex items-center gap-3 mb-8">
-        <img src="/brand/star.svg" alt="★" className="w-4 h-4" />
+        <StarIcon size={16} />
         <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-mid-grey">
           RELATED
         </span>
