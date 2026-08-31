@@ -94,9 +94,9 @@ function PolaroidFrame({ def }: { def: PolaroidDef }) {
 
   return (
     <Link
-      href={`/shop/${def.slug}`}
-      aria-label={`Ver producto — ${def.label}`}
-      className="block border-[10px] md:border-[12px] border-bone shadow-2xl transition-transform duration-[400ms] ease-[cubic-bezier(0.65,0,0.35,1)] hover:scale-[1.05] hover:-translate-y-1 hover:shadow-[0_20px_50px_rgba(0,0,0,0.6)]"
+      href={`/ropa-disenada/${def.slug}`}
+      aria-label={`Ver pieza — ${def.label}`}
+      className="block border-[10px] md:border-[12px] border-bone shadow-2xl"
     >
       <div className="aspect-[3/4] relative overflow-hidden">
         {!imgError ? (
@@ -178,14 +178,14 @@ export function HeroCollage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 1.0, duration: 0.6, ease: [0.65, 0, 0.35, 1] }}
       >
-        <Link
-          href="/shop?drop=new"
+        <a
+          href="#portfolio"
           className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.3em] text-bone hover:text-brand-red transition-colors duration-[400ms]"
         >
           <span className="animate-blink">★</span>
-          <span>VER TODA LA ROPA</span>
+          <span>VER PORTFOLIO</span>
           <StarIcon size={14} animate />
-        </Link>
+        </a>
       </motion.div>
 
       </div>

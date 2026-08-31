@@ -1,32 +1,29 @@
-export type Category = 'tops' | 'bottoms' | 'outerwear' | 'accessories'
-export type DropStatus = 'new' | 'archive'
+export type Category = 'designed' | 'treated' | 'paintings' | 'jewelry' | 'objects'
+export type PieceStatus = 'available' | 'sold'
 
-export interface Product {
+export interface Piece {
   id: string
   slug: string
   name: string
-  product_number: string
+  piece_number: string
   category: Category
-  drop_name: string | null
-  drop_status: DropStatus
-  price_ars: number
+  year: string | null
+  medium: string | null
   description: string | null
-  materials: string | null
-  sizes: string[]
+  status: PieceStatus
   is_featured: boolean
-  is_sold_out: boolean
   created_at: string
 }
 
-export interface ProductImage {
+export interface PieceImage {
   id: string
-  product_id: string
+  piece_id: string
   url: string
   alt: string | null
   display_order: number
   is_primary: boolean
 }
 
-export interface ProductWithImages extends Product {
-  product_images: ProductImage[]
+export interface PieceWithImages extends Piece {
+  piece_images: PieceImage[]
 }

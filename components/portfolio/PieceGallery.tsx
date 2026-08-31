@@ -1,17 +1,17 @@
 'use client'
 import { useState } from 'react'
 import Image from 'next/image'
-import type { ProductImage } from '@/lib/types'
+import type { PieceImage } from '@/lib/types'
 import { PlaceholderImage, isPlaceholder, getPlaceholderLabel } from '@/components/ui/PlaceholderImage'
 
-interface ProductGalleryProps {
-  images: ProductImage[]
-  productName: string
+interface PieceGalleryProps {
+  images: PieceImage[]
+  pieceName: string
 }
 
-export function ProductGallery({ images, productName }: ProductGalleryProps) {
+export function PieceGallery({ images, pieceName }: PieceGalleryProps) {
   const primaryImage = images.find((img) => img.is_primary) ?? images[0]
-  const [activeImage, setActiveImage] = useState<ProductImage | undefined>(primaryImage)
+  const [activeImage, setActiveImage] = useState<PieceImage | undefined>(primaryImage)
 
   const sorted = [...images].sort((a, b) => a.display_order - b.display_order)
 
@@ -28,14 +28,14 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
           ) : (
             <Image
               src={activeImage.url}
-              alt={activeImage.alt ?? productName}
+              alt={activeImage.alt ?? pieceName}
               fill
               className="object-cover"
               priority
             />
           )
         ) : (
-          <PlaceholderImage label={productName} className="absolute inset-0" />
+          <PlaceholderImage label={pieceName} className="absolute inset-0" />
         )}
       </div>
 
@@ -62,7 +62,7 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
                 ) : (
                   <Image
                     src={img.url}
-                    alt={img.alt ?? productName}
+                    alt={img.alt ?? pieceName}
                     fill
                     className="object-cover"
                   />

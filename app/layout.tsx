@@ -3,6 +3,8 @@ import { Playfair_Display, JetBrains_Mono, Inter } from 'next/font/google'
 import './globals.css'
 import { Nav } from '@/components/ui/Nav'
 import { Footer } from '@/components/ui/Footer'
+import { getServerLocale } from '@/lib/i18n/server'
+import { getDictionary } from '@/lib/i18n/dictionaries'
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -34,15 +36,18 @@ export const metadata: Metadata = {
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const locale = getServerLocale()
+  const dict = getDictionary(locale)
+
   return (
     <html
-      lang="es"
+      lang={locale}
       className={`${playfair.variable} ${jetbrainsMono.variable} ${inter.variable}`}
     >
       <body>
-        <Nav />
+        <Nav locale={locale} dict={dict} />
         <main>{children}</main>
-        <Footer />
+        <Footer dict={dict} />
       </body>
     </html>
   )

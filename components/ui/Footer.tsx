@@ -1,7 +1,13 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { CATEGORIES } from '@/lib/categories'
+import type { Dictionary } from '@/lib/i18n/dictionaries'
 
-export function Footer() {
+interface FooterProps {
+  dict: Dictionary
+}
+
+export function Footer({ dict }: FooterProps) {
   return (
     <footer className="bg-ink border-t border-mid-grey/10 py-16 px-4 md:px-8">
       <div className="max-w-7xl mx-auto">
@@ -33,39 +39,36 @@ export function Footer() {
               ★ [EMAIL]
             </a>
             <p className="font-mono text-xs text-mid-grey uppercase tracking-widest">
-              ★ BUENOS AIRES, AR
+              {dict.footer.location}
             </p>
           </div>
 
           <div className="flex flex-col gap-2 md:text-right">
-            <nav className="flex gap-4">
-              <Link
-                href="/shop?drop=new"
-                className="font-mono text-[10px] text-mid-grey hover:text-bone transition-colors uppercase tracking-widest"
-              >
-                New
-              </Link>
-              <Link
-                href="/shop?drop=archive"
-                className="font-mono text-[10px] text-mid-grey hover:text-bone transition-colors uppercase tracking-widest"
-              >
-                Archivo
-              </Link>
+            <nav className="flex flex-wrap gap-4 md:justify-end">
+              {CATEGORIES.map((category) => (
+                <Link
+                  key={category.key}
+                  href={`/${category.slug}`}
+                  className="font-mono text-[10px] text-mid-grey hover:text-bone transition-colors uppercase tracking-widest"
+                >
+                  {dict.categories[category.key].label}
+                </Link>
+              ))}
               <Link
                 href="/about"
                 className="font-mono text-[10px] text-mid-grey hover:text-bone transition-colors uppercase tracking-widest"
               >
-                About
+                {dict.nav.about}
               </Link>
               <Link
                 href="/contact"
                 className="font-mono text-[10px] text-mid-grey hover:text-bone transition-colors uppercase tracking-widest"
               >
-                Contact
+                {dict.nav.contact}
               </Link>
             </nav>
             <p className="font-mono text-[10px] text-mid-grey/50 uppercase tracking-widest">
-              © 2024 KID DREAMS BIG — ALL RIGHTS RESERVED
+              {dict.footer.copyright}
             </p>
           </div>
         </div>

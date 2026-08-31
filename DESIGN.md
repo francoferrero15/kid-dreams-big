@@ -74,7 +74,7 @@ In Framer Motion: `ease: [0.65, 0, 0.35, 1]`
 | Page entrance (`template.tsx`) | 600ms |
 | Hover transitions (color, opacity) | 300–400ms |
 | Framer Motion panel/overlay | 300ms |
-| Image crossfade (ProductCard) | 400ms |
+| Image crossfade (PieceCard) | 400ms |
 | Polaroid entrance stagger | 80ms per item, 700ms each |
 | Marquee | 40s linear infinite |
 | Star pulse | 4s |
@@ -108,7 +108,7 @@ In Framer Motion: `ease: [0.65, 0, 0.35, 1]`
 
 ## Placeholder Strategy
 
-All product images use `url: 'placeholder:PRODUCT 001 · FRONT'` format in `lib/mock-data.ts`.
+All piece images use `url: 'placeholder:RETRATO 01'` format in `lib/mock-data.ts`.
 
 ### How It Works
 - `isPlaceholder(url: string): boolean` — returns `true` if url is empty or starts with `placeholder:`
@@ -116,8 +116,8 @@ All product images use `url: 'placeholder:PRODUCT 001 · FRONT'` format in `lib/
 - `<PlaceholderImage label={...} />` renders a `#111111` `div` with the label in mono text — no external image requests, no broken images, pure CSS
 
 ### Swapping to Real Photos
-1. Upload image to Supabase Storage
-2. Update `url` in `product_images` table to the full public URL
+1. Upload image to Supabase Storage (or drop it in `/public`)
+2. Update `url` in `lib/mock-data.ts` (or the `piece_images` table, if using Supabase) to the full public URL
 3. The `isPlaceholder` check will return `false` and `<Image>` from `next/image` will render instead
 4. No component changes needed — the pattern is fully automatic
 
