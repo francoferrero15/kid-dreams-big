@@ -68,6 +68,9 @@ export function Footer({ dict }: FooterProps) {
               </Link>
             </nav>
             <p className="font-mono text-[10px] text-mid-grey/50 uppercase tracking-widest">
+              {dict.footer.credit}
+            </p>
+            <p className="font-mono text-[10px] text-mid-grey/50 uppercase tracking-widest">
               {dict.footer.copyright}
             </p>
           </div>

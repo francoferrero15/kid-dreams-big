@@ -28,6 +28,12 @@ export default function AboutPage() {
             style={{ fontSize: 'clamp(3rem, 8vw, 8rem)' }}
           >
             KID DREAMS BIG
+            <span
+              className="align-super font-mono ml-1 text-mid-grey"
+              style={{ fontSize: '0.15em' }}
+            >
+              ™
+            </span>
           </h1>
           <div className="max-w-2xl">
             {t.intro.map((paragraph, i) => (
@@ -89,6 +95,9 @@ export default function AboutPage() {
         {/* End mark */}
         <div className="flex flex-col items-center gap-6 py-8">
           <StarIcon size={48} animate />
+          <p className="font-mono text-[9px] uppercase tracking-[0.3em] text-mid-grey/50">
+            &ldquo;{t.manifestoLabel}&rdquo;
+          </p>
           <p className="font-display italic text-bone text-xl md:text-2xl text-center">
             &ldquo;Designed for those who refuse to dream small.&rdquo;
           </p>

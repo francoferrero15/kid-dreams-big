@@ -6,6 +6,7 @@ import { getCategoryBySlug } from '@/lib/categories'
 import { PieceGallery } from '@/components/portfolio/PieceGallery'
 import { RelatedPieces } from '@/components/portfolio/RelatedPieces'
 import { InquireCTA } from '@/components/portfolio/InquireCTA'
+import { HangTag } from '@/components/ui/HangTag'
 import { getServerLocale } from '@/lib/i18n/server'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 
@@ -58,7 +59,11 @@ export default async function PiecePage({ params }: PiecePageProps) {
         {/* Main layout */}
         <div className="md:grid md:grid-cols-2 md:gap-12 lg:gap-20">
           {/* Left: Gallery */}
-          <div>
+          <div className="relative">
+            <HangTag
+              text={text.tag}
+              className="absolute -top-3 -right-3 z-10 -rotate-6"
+            />
             <PieceGallery images={piece.piece_images} pieceName={piece.name} />
           </div>
 

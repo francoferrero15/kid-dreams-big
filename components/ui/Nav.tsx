@@ -22,7 +22,7 @@ export function Nav({ locale, dict }: NavProps) {
         <Link href="/" className="flex items-center gap-2 mr-4 md:mr-8 shrink-0">
           <Image src="/brand/star.svg" alt="★" width={28} height={28} />
           <span className="font-mono text-xs text-bone uppercase tracking-[0.15em] hidden sm:block">
-            Kid Dreams Big
+            Kid Dreams Big<span className="text-mid-grey">™</span>
           </span>
         </Link>
 

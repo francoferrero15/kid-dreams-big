@@ -60,6 +60,19 @@ The red star (`/public/brand/star.svg`) is the primary brand mark. It is used ac
 
 ---
 
+## Industrial Labels — Off-White/Virgil Abloh Devices
+
+A small set of typographic devices borrowed from Virgil Abloh's design language (Off-White, and the wider streetwear-as-industrial-design tradition), applied as accents on top of the existing system — no new fonts or colors, just a few recurring conventions. (Chrome Hearts' influence shows up as language, not iconography — "hecho a mano" / "pieza única" everywhere — deliberately *not* their cross/dagger motif, which they litigate aggressively.)
+
+- **Quoted names.** Piece names and the brand name are always wrapped in curly quotes (`&ldquo;…&rdquo;`) wherever they appear as a heading — `PieceCard`, the piece detail `<h1>`, `About`. Reads as a label pointing at an object, not just a title.
+- **`HangTag` component** (`components/ui/HangTag.tsx`). A small offset bone-colored swing tag with quoted mono caps text, rotated and pinned to a corner — used on the piece detail page gallery. Text comes from `dict.categories[key].tag` (e.g. `"ONE OF ONE"`, `"HANDMADE"`) in `lib/i18n/dictionaries.ts` — edit there to change a category's tag copy per locale.
+- **`™` after the wordmark.** Appears after "Kid Dreams Big" in the Nav and after "KID DREAMS BIG" on the About page `<h1>` — always small/muted (`text-mid-grey`, reduced size), never as large as the name itself.
+- **`c/o KID DREAMS BIG`.** A credit line in the Footer, above the copyright line (`dict.footer.credit`) — kept identical across all three locales on purpose, like the hero manifesto.
+- **`"MANIFESTO"`** — quoted mono label above the closing tagline quote on the About page (`dict.about.manifestoLabel`).
+- **Arrows as separators.** `→` on forward-moving CTAs ("VER TODO →", "CONOCER MÁS →"), `←` on back-links. Already established, just keep using it for new CTAs rather than introducing new iconography.
+
+---
+
 ## Motion
 
 ### Easing Curve

@@ -12,6 +12,10 @@ export function isLocale(value: string | undefined | null): value is Locale {
 interface CategoryText {
   label: string
   tagline: string
+  // Off-White-style quoted hangtag shown on the piece detail page image —
+  // e.g. "ONE OF ONE", "HANDMADE". Short, all-caps, no punctuation; the
+  // component that renders it adds the quote marks and rotation.
+  tag: string
 }
 
 interface Discipline {
@@ -52,6 +56,7 @@ export interface Dictionary {
     disciplines: [Discipline, Discipline, Discipline, Discipline, Discipline]
     locationLabel: string
     quote: string
+    manifestoLabel: string
   }
   contact: {
     title: string
@@ -70,6 +75,9 @@ export interface Dictionary {
   footer: {
     location: string
     copyright: string
+    // "c/o KID DREAMS BIG" — Virgil Abloh/Off-White signature device, kept
+    // untranslated in every locale on purpose (like the hero manifesto).
+    credit: string
   }
 }
 
@@ -81,11 +89,11 @@ export interface Dictionary {
 const es: Dictionary = {
   nav: { about: 'SOBRE MÍ', contact: 'CONTACTO' },
   categories: {
-    designed: { label: 'ROPA DISEÑADA', tagline: 'Piezas originales, diseñadas de cero.' },
-    treated: { label: 'ROPA TRATADA', tagline: 'Prendas intervenidas y transformadas a mano.' },
-    paintings: { label: 'CUADROS', tagline: 'Obras sobre tela.' },
-    jewelry: { label: 'JOYERÍA', tagline: 'Anillos y piezas hechas a mano.' },
-    objects: { label: 'OBJETOS', tagline: 'Objetos y textiles para el hogar.' },
+    designed: { label: 'ROPA DISEÑADA', tagline: 'Piezas originales, diseñadas de cero.', tag: 'DISEÑO ORIGINAL' },
+    treated: { label: 'ROPA TRATADA', tagline: 'Prendas intervenidas y transformadas a mano.', tag: 'PIEZA INTERVENIDA' },
+    paintings: { label: 'CUADROS', tagline: 'Obras sobre tela.', tag: 'OBRA ÚNICA' },
+    jewelry: { label: 'JOYERÍA', tagline: 'Anillos y piezas hechas a mano.', tag: 'HECHO A MANO' },
+    objects: { label: 'OBJETOS', tagline: 'Objetos y textiles para el hogar.', tag: 'PIEZA ÚNICA' },
   },
   home: {
     viewAll: 'VER TODO →',
@@ -121,6 +129,7 @@ const es: Dictionary = {
     ],
     locationLabel: '★ BUENOS AIRES, AR',
     quote: '"El sueño siempre fue más grande que la ciudad."',
+    manifestoLabel: 'MANIFESTO',
   },
   contact: {
     title: 'CONTACTO',
@@ -139,17 +148,18 @@ const es: Dictionary = {
   footer: {
     location: '★ BUENOS AIRES, AR',
     copyright: '© 2026 KID DREAMS BIG — TODOS LOS DERECHOS RESERVADOS',
+    credit: 'c/o KID DREAMS BIG',
   },
 }
 
 const en: Dictionary = {
   nav: { about: 'ABOUT', contact: 'CONTACT' },
   categories: {
-    designed: { label: 'DESIGNED CLOTHING', tagline: 'Original pieces, designed from scratch.' },
-    treated: { label: 'TREATED CLOTHING', tagline: 'Garments reworked and transformed by hand.' },
-    paintings: { label: 'PAINTINGS', tagline: 'Works on canvas.' },
-    jewelry: { label: 'JEWELRY', tagline: 'Handmade rings and pieces.' },
-    objects: { label: 'OBJECTS', tagline: 'Objects and textiles for the home.' },
+    designed: { label: 'DESIGNED CLOTHING', tagline: 'Original pieces, designed from scratch.', tag: 'ORIGINAL DESIGN' },
+    treated: { label: 'TREATED CLOTHING', tagline: 'Garments reworked and transformed by hand.', tag: 'REWORKED PIECE' },
+    paintings: { label: 'PAINTINGS', tagline: 'Works on canvas.', tag: 'ONE OF ONE' },
+    jewelry: { label: 'JEWELRY', tagline: 'Handmade rings and pieces.', tag: 'HANDMADE' },
+    objects: { label: 'OBJECTS', tagline: 'Objects and textiles for the home.', tag: 'ONE OF ONE' },
   },
   home: {
     viewAll: 'VIEW ALL →',
@@ -185,6 +195,7 @@ const en: Dictionary = {
     ],
     locationLabel: '★ BUENOS AIRES, AR',
     quote: '"The dream was always bigger than the city."',
+    manifestoLabel: 'MANIFESTO',
   },
   contact: {
     title: 'CONTACT',
@@ -203,17 +214,18 @@ const en: Dictionary = {
   footer: {
     location: '★ BUENOS AIRES, AR',
     copyright: '© 2026 KID DREAMS BIG — ALL RIGHTS RESERVED',
+    credit: 'c/o KID DREAMS BIG',
   },
 }
 
 const fr: Dictionary = {
   nav: { about: 'À PROPOS', contact: 'CONTACT' },
   categories: {
-    designed: { label: 'VÊTEMENTS CONÇUS', tagline: 'Pièces originales, conçues de zéro.' },
-    treated: { label: 'VÊTEMENTS TRAITÉS', tagline: 'Vêtements retravaillés et transformés à la main.' },
-    paintings: { label: 'TABLEAUX', tagline: 'Œuvres sur toile.' },
-    jewelry: { label: 'BIJOUX', tagline: 'Bagues et pièces faites à la main.' },
-    objects: { label: 'OBJETS', tagline: 'Objets et textiles pour la maison.' },
+    designed: { label: 'VÊTEMENTS CONÇUS', tagline: 'Pièces originales, conçues de zéro.', tag: 'DESIGN ORIGINAL' },
+    treated: { label: 'VÊTEMENTS TRAITÉS', tagline: 'Vêtements retravaillés et transformés à la main.', tag: 'PIÈCE RETRAVAILLÉE' },
+    paintings: { label: 'TABLEAUX', tagline: 'Œuvres sur toile.', tag: 'PIÈCE UNIQUE' },
+    jewelry: { label: 'BIJOUX', tagline: 'Bagues et pièces faites à la main.', tag: 'FAIT MAIN' },
+    objects: { label: 'OBJETS', tagline: 'Objets et textiles pour la maison.', tag: 'PIÈCE UNIQUE' },
   },
   home: {
     viewAll: 'VOIR TOUT →',
@@ -249,6 +261,7 @@ const fr: Dictionary = {
     ],
     locationLabel: '★ BUENOS AIRES, AR',
     quote: '« Le rêve a toujours été plus grand que la ville. »',
+    manifestoLabel: 'MANIFESTE',
   },
   contact: {
     title: 'CONTACT',
@@ -267,6 +280,7 @@ const fr: Dictionary = {
   footer: {
     location: '★ BUENOS AIRES, AR',
     copyright: '© 2026 KID DREAMS BIG — TOUS DROITS RÉSERVÉS',
+    credit: 'c/o KID DREAMS BIG',
   },
 }
 
