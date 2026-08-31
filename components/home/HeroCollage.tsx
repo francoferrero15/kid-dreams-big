@@ -61,10 +61,10 @@ const polaroids: PolaroidDef[] = [
   },
   {
     label: 'PHOTO 06',
-    imagePath: '/pieces/cuadro-triangulos-rojo.jpg',
+    imagePath: '/pieces/cuadro-vinilo-intervenido.jpg',
     className: 'top-[44%] right-[13%] w-[155px] md:w-[205px] z-[25]',
     rotate: 6,
-    slug: 'triangulos-rojo',
+    slug: 'vinilo-intervenido',
     categorySlug: 'cuadros',
   },
   {
