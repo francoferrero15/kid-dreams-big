@@ -27,7 +27,8 @@ INSERT INTO pieces (id, slug, name, piece_number, category, year, medium, descri
 
   ('00000000-0000-0000-0000-000000000020', 'alfombra-bloques-01', 'ALFOMBRA BLOQUES 01', '020', 'objects', '2024', 'Lana — tejido en bloques de color', 'Alfombra tejida en bloques de color, paleta crudo, celeste y bordó con detalle en negro. Flecos en los laterales.', 'available', true, '2024-06-01T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000021', 'almohadon-bloques-02', 'ALMOHADÓN BLOQUES 02', '021', 'objects', '2024', 'Lana bordada — misma paleta que la Alfombra Bloques 01', 'Almohadón a juego con la alfombra, terminación de borde festoneado.', 'available', true, '2024-06-01T00:00:00Z'),
-  ('00000000-0000-0000-0000-000000000022', 'living-bloques-03', 'LIVING BLOQUES 03', '022', 'objects', '2024', 'Set de manta y almohadón sobre sillón', 'El almohadón y la manta de la misma serie, en contexto sobre un sillón.', 'available', false, '2024-06-01T00:00:00Z');
+  ('00000000-0000-0000-0000-000000000022', 'living-bloques-03', 'LIVING BLOQUES 03', '022', 'objects', '2024', 'Set de manta y almohadón sobre sillón', 'El almohadón y la manta de la misma serie, en contexto sobre un sillón.', 'available', false, '2024-06-01T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000023', 'cenicero-kiid', 'CENICERO KIIID', '023', 'objects', '2024', 'Cerámica esmaltada', 'Cenicero de cerámica con el wordmark "KIIID" y el texto "KIIID IS SOMETHING ELSE" bordeando la pieza.', 'available', false, '2024-07-01T00:00:00Z');
 
 -- Seed piece images. Real photos exist for pieces 001–007 (see /public/products)
 -- and for the paintings 011/012/013/017/018/019 (see /public/pieces); the rest
@@ -59,4 +60,7 @@ INSERT INTO piece_images (piece_id, url, alt, display_order, is_primary) VALUES
 
   ('00000000-0000-0000-0000-000000000020', '/pieces/alfombra-01.jpg', 'Alfombra Bloques 01', 0, true),
   ('00000000-0000-0000-0000-000000000021', '/pieces/almohadon-01.jpg', 'Almohadón Bloques 02', 0, true),
-  ('00000000-0000-0000-0000-000000000022', '/pieces/sillon-01.jpg', 'Living Bloques 03', 0, true);
+  ('00000000-0000-0000-0000-000000000022', '/pieces/sillon-01.jpg', 'Living Bloques 03', 0, true),
+
+  ('00000000-0000-0000-0000-000000000023', '/pieces/cenicero-kiid-frente.jpg', 'Cenicero KIIID — Frente', 0, true),
+  ('00000000-0000-0000-0000-000000000023', '/pieces/cenicero-kiid-arriba.jpg', 'Cenicero KIIID — Arriba', 1, false);

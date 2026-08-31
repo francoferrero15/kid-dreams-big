@@ -353,4 +353,18 @@ export const MOCK_PIECES: PieceWithImages[] = [
     created_at: '2024-06-01T00:00:00Z',
     piece_images: makeImages('22', '/pieces/sillon-01.jpg'),
   },
+  {
+    id: '23',
+    slug: 'cenicero-kiid',
+    name: 'CENICERO KIIID',
+    piece_number: '023',
+    category: 'objects',
+    year: '2024',
+    medium: 'Cerámica esmaltada',
+    description: 'Cenicero de cerámica con el wordmark "KIIID" y el texto "KIIID IS SOMETHING ELSE" bordeando la pieza.',
+    status: 'available',
+    is_featured: false,
+    created_at: '2024-07-01T00:00:00Z',
+    piece_images: makeImages('23', '/pieces/cenicero-kiid-frente.jpg', '/pieces/cenicero-kiid-arriba.jpg'),
+  },
 ]
