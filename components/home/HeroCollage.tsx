@@ -124,11 +124,7 @@ function PolaroidFrame({ def }: { def: PolaroidDef }) {
           <PlaceholderImage label={def.label} className="w-full h-full" />
         )}
       </div>
-      <div className="bg-bone h-7 flex items-center justify-center">
-        <span className="font-mono text-[7px] text-ink/30 uppercase tracking-widest">
-          {def.label}
-        </span>
-      </div>
+      <div className="bg-bone h-7" />
     </Link>
   )
 }
@@ -146,7 +142,7 @@ export function HeroCollage() {
 
       {/* Polaroids — all clustered right half */}
       <motion.div
-        className="absolute inset-0 z-[2] opacity-60 md:opacity-100"
+        className="absolute inset-0 z-[2]"
         variants={containerVariants}
         initial="hidden"
         animate="visible"
