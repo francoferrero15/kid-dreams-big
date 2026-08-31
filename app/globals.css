@@ -41,6 +41,17 @@ body {
   background: #8A8A8A;
 }
 
+/* Hides the scrollbar on an overflow-x-auto container while keeping it
+   scrollable (wheel/touch/drag) — used on the nav's category strip so it
+   doesn't show a chunky default horizontal scrollbar when it clips. */
+.scrollbar-none {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* old Edge/IE */
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
 /* Film grain overlay */
 .grain-overlay {
   position: absolute;

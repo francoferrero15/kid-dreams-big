@@ -28,7 +28,7 @@ export function Nav({ locale, dict }: NavProps) {
 
         {/* Center-left nav links — shrinks and scrolls internally before it ever
             overlaps the language switcher / contact / star on the right */}
-        <div className="flex items-center gap-4 overflow-x-auto min-w-0">
+        <div className="flex items-center gap-4 overflow-x-auto min-w-0 scrollbar-none">
           {CATEGORIES.map((category) => (
             <Link
               key={category.key}
