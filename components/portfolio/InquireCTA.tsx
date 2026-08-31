@@ -4,22 +4,13 @@ import type { Dictionary } from '@/lib/i18n/dictionaries'
 interface InquireCTAProps {
   pieceName: string
   pieceNumber: string
-  isSold: boolean
   dict: Dictionary
 }
 
-export function InquireCTA({ pieceName, pieceNumber, isSold, dict }: InquireCTAProps) {
+export function InquireCTA({ pieceName, pieceNumber, dict }: InquireCTAProps) {
   const whatsappUrl = `https://wa.me/[WHATSAPP]?text=${encodeURIComponent(
     `Hola, me interesa "${pieceName}" — PIEZA ${pieceNumber}`,
   )}`
-
-  if (isSold) {
-    return (
-      <div className="border border-mid-grey/30 px-8 py-4 font-mono text-sm text-mid-grey uppercase tracking-widest text-center">
-        {dict.piece.sold}
-      </div>
-    )
-  }
 
   return (
     <a

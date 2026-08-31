@@ -44,8 +44,6 @@ export interface Dictionary {
     pieceLabel: string
     materialsLabel: string
     inquire: string
-    sold: string
-    soldBadge: string
     moreFromSeries: string
   }
   about: {
@@ -105,8 +103,6 @@ const es: Dictionary = {
     pieceLabel: 'PIEZA',
     materialsLabel: 'TÉCNICA / MATERIALES',
     inquire: 'CONSULTAR',
-    sold: 'PIEZA VENDIDA',
-    soldBadge: 'VENDIDA',
     moreFromSeries: 'MÁS DE ESTA SERIE',
   },
   about: {
@@ -171,8 +167,6 @@ const en: Dictionary = {
     pieceLabel: 'PIECE',
     materialsLabel: 'TECHNIQUE / MATERIALS',
     inquire: 'INQUIRE',
-    sold: 'PIECE SOLD',
-    soldBadge: 'SOLD',
     moreFromSeries: 'MORE FROM THIS SERIES',
   },
   about: {
@@ -237,8 +231,6 @@ const fr: Dictionary = {
     pieceLabel: 'PIÈCE',
     materialsLabel: 'TECHNIQUE / MATÉRIAUX',
     inquire: 'CONTACTER',
-    sold: 'PIÈCE VENDUE',
-    soldBadge: 'VENDU',
     moreFromSeries: 'PLUS DE CETTE SÉRIE',
   },
   about: {

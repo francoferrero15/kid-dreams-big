@@ -59,7 +59,7 @@ Two things are deliberately **not** translated — they're the brand's slogan, k
 
 ## Adding Pieces
 
-**Via `lib/mock-data.ts` (no Supabase needed):** add an entry to the `MOCK_PIECES` array — copy an existing one as a template. Fields: `slug` (unique, used in the URL), `name`, `piece_number`, `category` (one of the keys from the table above), `year`, `medium` (materials/technique — free text), `description`, `status` (`'available'` or `'sold'`), `is_featured` (shows it on the homepage), and `piece_images` via the `makeImages()` helper.
+**Via `lib/mock-data.ts` (no Supabase needed):** add an entry to the `MOCK_PIECES` array — copy an existing one as a template. Fields: `slug` (unique, used in the URL), `name`, `piece_number`, `category` (one of the keys from the table above), `year`, `medium` (materials/technique — free text), `description`, `is_featured` (shows it on the homepage), and `piece_images` via the `makeImages()` helper.
 
 **Via Supabase** (if configured): insert into `pieces`, then into `piece_images` referencing the new piece's `id`. See `supabase/schema.sql` and `supabase/seed.sql` for the shape.
 

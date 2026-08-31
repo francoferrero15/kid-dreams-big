@@ -44,7 +44,7 @@ export function CategoryShowcase({ category, pieces, dict }: CategoryShowcasePro
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
         {pieces.slice(0, 4).map((piece) => (
-          <PieceCard key={piece.id} piece={piece} dict={dict} />
+          <PieceCard key={piece.id} piece={piece} />
         ))}
       </div>
 

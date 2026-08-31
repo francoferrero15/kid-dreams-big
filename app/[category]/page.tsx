@@ -57,7 +57,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         ) : (
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
             {pieces.map((piece) => (
-              <PieceCard key={piece.id} piece={piece} dict={dict} />
+              <PieceCard key={piece.id} piece={piece} />
             ))}
           </div>
         )}

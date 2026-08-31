@@ -7,10 +7,6 @@ interface GetPiecesOptions {
   limit?: number
 }
 
-export function isSold(piece: Pick<PieceWithImages, 'status'>): boolean {
-  return piece.status === 'sold'
-}
-
 function filterMock(opts?: GetPiecesOptions): PieceWithImages[] {
   let results = [...MOCK_PIECES]
   if (opts?.category) {

@@ -14,7 +14,6 @@ create table pieces (
   year text,
   medium text,
   description text,
-  status text not null default 'available' check (status in ('available', 'sold')),
   is_featured boolean default false,
   created_at timestamptz default now()
 );

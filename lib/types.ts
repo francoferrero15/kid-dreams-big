@@ -1,5 +1,4 @@
 export type Category = 'designed' | 'treated' | 'paintings' | 'jewelry' | 'objects'
-export type PieceStatus = 'available' | 'sold'
 
 export interface Piece {
   id: string
@@ -10,7 +9,6 @@ export interface Piece {
   year: string | null
   medium: string | null
   description: string | null
-  status: PieceStatus
   is_featured: boolean
   created_at: string
 }

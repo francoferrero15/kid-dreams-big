@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { getPieceBySlug, getRelatedPieces, isSold } from '@/lib/pieces'
+import { getPieceBySlug, getRelatedPieces } from '@/lib/pieces'
 import { getCategoryBySlug } from '@/lib/categories'
 import { PieceGallery } from '@/components/portfolio/PieceGallery'
 import { RelatedPieces } from '@/components/portfolio/RelatedPieces'
@@ -99,7 +99,6 @@ export default async function PiecePage({ params }: PiecePageProps) {
               <InquireCTA
                 pieceName={piece.name}
                 pieceNumber={piece.piece_number}
-                isSold={isSold(piece)}
                 dict={dict}
               />
             </div>

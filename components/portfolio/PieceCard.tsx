@@ -1,17 +1,14 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import type { PieceWithImages } from '@/lib/types'
-import { isSold } from '@/lib/pieces'
 import { getCategoryByKey } from '@/lib/categories'
 import { PlaceholderImage, isPlaceholder, getPlaceholderLabel } from '@/components/ui/PlaceholderImage'
-import type { Dictionary } from '@/lib/i18n/dictionaries'
 
 interface PieceCardProps {
   piece: PieceWithImages
-  dict: Dictionary
 }
 
-export function PieceCard({ piece, dict }: PieceCardProps) {
+export function PieceCard({ piece }: PieceCardProps) {
   const primaryImage =
     piece.piece_images.find((img) => img.is_primary) ?? piece.piece_images[0]
 
@@ -37,17 +34,6 @@ export function PieceCard({ piece, dict }: PieceCardProps) {
           )
         ) : (
           <PlaceholderImage label={piece.name} className="absolute inset-0" />
-        )}
-
-        {/* Sold overlay */}
-        {isSold(piece) && (
-          <div className="absolute inset-0 flex items-center justify-center overflow-hidden z-10">
-            <div className="absolute w-[200%] py-2.5 bg-brand-red/90 rotate-[-35deg] flex items-center justify-center">
-              <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-bone">
-                {dict.piece.soldBadge}
-              </span>
-            </div>
-          </div>
         )}
       </div>
 
