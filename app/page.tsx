@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { HeroCollage } from '@/components/home/HeroCollage'
 import { CategoryShowcase } from '@/components/home/CategoryShowcase'
-import { AboutTeaser } from '@/components/home/AboutTeaser'
 import { Marquee } from '@/components/home/Marquee'
 import { getPieces } from '@/lib/pieces'
 import { CATEGORIES } from '@/lib/categories'
@@ -29,7 +28,6 @@ export default async function HomePage() {
           <CategoryShowcase key={category.key} category={category} pieces={piecesByCategory[i]} dict={dict} />
         ))}
       </div>
-      <AboutTeaser dict={dict} />
     </>
   )
 }

@@ -32,13 +32,6 @@ export interface Dictionary {
   categories: Record<Category, CategoryText>
   home: {
     viewAll: string
-    aboutTeaser: {
-      eyebrow: string
-      headingPlain: string
-      headingItalic: string
-      body: string
-      cta: string
-    }
   }
   categoryPage: {
     comingSoon: string
@@ -97,13 +90,6 @@ const es: Dictionary = {
   },
   home: {
     viewAll: 'VER TODO →',
-    aboutTeaser: {
-      eyebrow: 'SOBRE MÍ',
-      headingPlain: 'Ropa, cuadros, joyería —',
-      headingItalic: 'todo del mismo lugar.',
-      body: 'Cada pieza de este portfolio sale del mismo taller: prendas diseñadas de cero, ropa intervenida a mano, cuadros y joyería. Un solo criterio detrás de todo.',
-      cta: 'CONOCER MÁS →',
-    },
   },
   categoryPage: { comingSoon: 'Próximamente.' },
   piece: {
@@ -163,13 +149,6 @@ const en: Dictionary = {
   },
   home: {
     viewAll: 'VIEW ALL →',
-    aboutTeaser: {
-      eyebrow: 'ABOUT ME',
-      headingPlain: 'Clothing, paintings, jewelry —',
-      headingItalic: 'all from the same place.',
-      body: 'Every piece in this portfolio comes out of the same workshop: clothing designed from scratch, hand-treated garments, paintings and jewelry. One eye behind all of it.',
-      cta: 'LEARN MORE →',
-    },
   },
   categoryPage: { comingSoon: 'Coming soon.' },
   piece: {
@@ -229,13 +208,6 @@ const fr: Dictionary = {
   },
   home: {
     viewAll: 'VOIR TOUT →',
-    aboutTeaser: {
-      eyebrow: 'À PROPOS',
-      headingPlain: 'Vêtements, tableaux, bijoux —',
-      headingItalic: 'tout vient du même endroit.',
-      body: "Chaque pièce de ce portfolio sort du même atelier : vêtements conçus de zéro, vêtements traités à la main, tableaux et bijoux. Un seul regard derrière tout ça.",
-      cta: 'EN SAVOIR PLUS →',
-    },
   },
   categoryPage: { comingSoon: 'Bientôt disponible.' },
   piece: {
