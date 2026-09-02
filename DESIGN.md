@@ -108,14 +108,16 @@ In Framer Motion: `ease: [0.65, 0, 0.35, 1]`
 |-------|-----|-----|
 | `ink` | `#000000` | Page background — always |
 | `bone` | `#F5F1EA` | Primary text, borders, CTA backgrounds on hover |
-| `brand-red` | `#E63027` | Star, active states, sold-out banners, hover accents |
+| `brand-red` | `#E63027` | Star, active states, hover accents |
 | `mid-grey` | `#8A8A8A` | Secondary text, labels, muted UI |
+| `kraft` | `#E4D8BC` | Hero polaroid frames only (see below) |
 
 ### Rules
 - **`#FFFFFF` is never used.** `bone` (`#F5F1EA`) is the closest thing to white in the system — it reads warmer and less harsh.
-- **Brand-red is accent-only.** Never use it as a full section background or large fill. Red appears on: the star SVG, active nav links, sold-out banners, hover states on links.
+- **Brand-red is accent-only.** Never use it as a full section background or large fill. Red appears on: the star SVG, active nav links, hover states on links. Swapping the hero polaroid frame color (`bone` → `kraft`, below) doesn't touch this — red stays exactly where it already was.
 - **Background is always `ink`.** No section or component should have a light/bone background — everything floats on black.
 - `mid-grey` fades information into the background. Primary content is `bone`. Secondary metadata is `mid-grey`. Never use grey for anything that needs to be acted upon.
+- **`kraft` is scoped to one place**: the hero polaroid frames (`components/home/HeroCollage.tsx`) — chosen over `bone`/ink/mid-grey after a side-by-side comparison (warmer, more tactile, still enough contrast against `ink` to read as a physical object; black nearly disappeared into the background, grey read flat). Everywhere else that used to be `bone`-bordered — piece galleries, cards, `HangTag` — is untouched; don't spread `kraft` beyond the hero without a reason.
 
 ---
 

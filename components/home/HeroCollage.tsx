@@ -109,7 +109,7 @@ function PolaroidFrame({ def }: { def: PolaroidDef }) {
     <Link
       href={`/${def.categorySlug}/${def.slug}`}
       aria-label={`Ver pieza — ${def.label}`}
-      className="block border-[10px] md:border-[12px] border-bone shadow-2xl"
+      className="block border-[10px] md:border-[12px] border-kraft shadow-2xl"
     >
       <div className="aspect-[3/4] relative overflow-hidden">
         {!imgError ? (
@@ -124,7 +124,7 @@ function PolaroidFrame({ def }: { def: PolaroidDef }) {
           <PlaceholderImage label={def.label} className="w-full h-full" />
         )}
       </div>
-      <div className="bg-bone h-7" />
+      <div className="bg-kraft h-7" />
     </Link>
   )
 }

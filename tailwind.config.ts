@@ -12,6 +12,9 @@ const config: Config = {
         bone: '#F5F1EA',
         'brand-red': '#E63027',
         'mid-grey': '#8A8A8A',
+        // Warm cream — polaroid frame color (chosen over bone/ink/mid-grey
+        // after a canvas comparison; see components/home/HeroCollage.tsx).
+        kraft: '#E4D8BC',
       },
       fontFamily: {
         display: ['var(--font-display)', 'Georgia', 'serif'],
