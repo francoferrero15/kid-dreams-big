@@ -48,10 +48,13 @@ const ALL_CATEGORIES: CategoryMeta[] = [
   },
 ]
 
-// Temporarily pulled at Franco's request (2026-08-31) — pieces/dictionary
-// entries stay in place, just hidden from nav/home/routing. Remove the key
-// from this set to bring the category back with zero other changes.
-const HIDDEN_CATEGORIES = new Set<Category>(['jewelry'])
+// Hidden while a category has no real photos yet — only placeholder pieces
+// (jewelry was here too until real ring photos landed 2026-09-02; treated
+// went back in the same day, still placeholder-only). Pieces/dictionary
+// entries stay in place even when hidden — remove the key from this set the
+// moment real photos exist to bring the category back with zero other
+// changes.
+const HIDDEN_CATEGORIES = new Set<Category>(['treated'])
 
 // What the site actually shows — nav, footer, home page, and the [category]
 // route's generateStaticParams all read from this.

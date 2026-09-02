@@ -9,6 +9,8 @@ INSERT INTO pieces (id, slug, name, piece_number, category, year, medium, descri
   ('00000000-0000-0000-0000-000000000005', 'star-knit-hoodie', 'STAR KNIT HOODIE', '005', 'designed', '2023', '60% Wool — 40% Acrylic — Heavy Gauge Knit', 'Chunky-knit hooded sweater in navy. Intarsia pink star on front.', false, '2024-01-02T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000006', 'wagwan-knit-hoodie', 'WAG WAN KNIT HOODIE', '006', 'designed', '2023', '60% Wool — 40% Acrylic — Heavy Gauge Knit', 'Navy chunky-knit hoodie. Intarsia "WAG WAN" lettering with pink star accents.', false, '2024-01-01T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000007', 'champion-ba-tee', 'CHAMPION BA TEE', '007', 'designed', '2023', '100% Ringspun Cotton — 300gsm', 'Navy heavyweight tee. Varsity-style print. Clean boxy fit.', false, '2023-12-31T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000026', 'buzo-est', 'BUZO EST', '026', 'designed', '2024', 'Punto grueso', 'Buzo cuello alto en gris plomo, escudo bordado "EST" al pecho.', true, '2024-09-01T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000027', 'comme-des-fuckyou-hoodie', 'COMME DES FÜCKYÖU HOODIE', '027', 'designed', '2024', '100% Algodón — desteñido', 'Buzo con capucha amarillo mostaza, desteñido. "COMME DES FÜCKYÖU" estampado al frente con estrella.', true, '2024-09-01T00:00:00Z'),
 
   ('00000000-0000-0000-0000-000000000008', 'reworked-denim-01', 'REWORKED DENIM 01', '008', 'treated', '2024', 'Denim reciclado — teñido y blanqueado a mano', 'Campera de jean intervenida a mano: decoloración por zonas, parches cosidos y teñido natural. Pieza única.', true, '2024-03-01T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000009', 'bleached-flannel-02', 'BLEACHED FLANNEL 02', '009', 'treated', '2024', 'Franela recuperada — técnica de blanqueado', 'Camisa de franela de segunda mano, tratada con lavandina en patrón irregular.', false, '2024-02-15T00:00:00Z'),
@@ -21,18 +23,18 @@ INSERT INTO pieces (id, slug, name, piece_number, category, year, medium, descri
   ('00000000-0000-0000-0000-000000000018', 'tetraptico-pop', 'TETRÁPTICO POP', '018', 'paintings', '2023', 'Serigrafía — 4 paneles', 'Mismo motivo repetido en cuatro paneles de color, estilo pop.', false, '2023-07-15T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000019', 'pinceladas-color', 'PINCELADAS COLOR', '019', 'paintings', '2023', 'Acrílico sobre tela', 'Pinceladas verticales en paleta saturada, ritmo tipo código de barras.', false, '2023-06-05T00:00:00Z'),
 
-  ('00000000-0000-0000-0000-000000000014', 'anillo-plata-01', 'ANILLO PLATA 01', '014', 'jewelry', '2024', 'Plata 925', 'Anillo macizo hecho a mano, terminación martillada.', true, '2024-05-01T00:00:00Z'),
-  ('00000000-0000-0000-0000-000000000015', 'anillo-sello-02', 'ANILLO SELLO 02', '015', 'jewelry', '2024', 'Plata 925 — grabado a mano', 'Anillo tipo sello con grabado personalizado.', false, '2024-04-20T00:00:00Z'),
-  ('00000000-0000-0000-0000-000000000016', 'colgante-estrella-03', 'COLGANTE ESTRELLA 03', '016', 'jewelry', '2023', 'Plata 925 — cadena incluida', 'Colgante con forma de estrella, cadena fina de plata.', false, '2023-12-01T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000014', 'anillo-bloques', 'ANILLO BLOQUES', '014', 'jewelry', '2024', 'Plata 925 — esmalte de color', 'Anillo de plata 925 con bloques de esmalte de color. Mismo diseño, seis colores — elegí uno en la galería.', true, '2024-08-01T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000025', 'anillo-liso', 'ANILLO LISO', '025', 'jewelry', '2024', 'Plata 925 — plata, blanco o baño dorado', 'Mismo anillo sin los bloques de color, en plata, blanco o baño dorado.', false, '2024-08-01T00:00:00Z'),
 
   ('00000000-0000-0000-0000-000000000020', 'alfombra-bloques-01', 'ALFOMBRA BLOQUES 01', '020', 'objects', '2024', 'Lana — tejido en bloques de color', 'Alfombra tejida en bloques de color, paleta crudo, celeste y bordó con detalle en negro. Flecos en los laterales.', true, '2024-06-01T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000021', 'almohadon-bloques-02', 'ALMOHADÓN BLOQUES 02', '021', 'objects', '2024', 'Lana bordada — misma paleta que la Alfombra Bloques 01', 'Almohadón a juego con la alfombra, terminación de borde festoneado.', true, '2024-06-01T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000022', 'living-bloques-03', 'LIVING BLOQUES 03', '022', 'objects', '2024', 'Set de manta y almohadón sobre sillón', 'El almohadón y la manta de la misma serie, en contexto sobre un sillón.', false, '2024-06-01T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000023', 'cenicero-kiid', 'CENICERO KIIID', '023', 'objects', '2024', 'Cerámica esmaltada', 'Cenicero de cerámica con el wordmark "KIIID" y el texto "KIIID IS SOMETHING ELSE" bordeando la pieza.', false, '2024-07-01T00:00:00Z');
 
--- Seed piece images. Real photos exist for pieces 001–007 (see /public/products)
--- and for the paintings 011/012/013/017/018/019 (see /public/pieces); the rest
--- use the placeholder: convention until real photos are uploaded.
+-- Seed piece images. Real photos exist for pieces 001–007, 026, 027 (see
+-- /public/products), the paintings 011/012/013/017/018/019, and the jewelry
+-- 014/025 (see /public/pieces); the rest use the placeholder: convention
+-- until real photos are uploaded.
 INSERT INTO piece_images (piece_id, url, alt, display_order, is_primary) VALUES
   ('00000000-0000-0000-0000-000000000001', '/products/tee-white.jpg', 'Seoul Dutch White LS', 0, true),
   ('00000000-0000-0000-0000-000000000002', '/products/tee-blue.jpg', 'Seoul Dutch Blue LS', 0, true),
@@ -41,6 +43,9 @@ INSERT INTO piece_images (piece_id, url, alt, display_order, is_primary) VALUES
   ('00000000-0000-0000-0000-000000000005', '/products/hoodie-star.jpg', 'Star Knit Hoodie', 0, true),
   ('00000000-0000-0000-0000-000000000006', '/products/hoodie-wagwan.jpg', 'Wag Wan Knit Hoodie', 0, true),
   ('00000000-0000-0000-0000-000000000007', '/products/tee-champion.jpg', 'Champion BA Tee', 0, true),
+  ('00000000-0000-0000-0000-000000000026', '/products/buzo-est-01.jpg', 'Buzo EST', 0, true),
+  ('00000000-0000-0000-0000-000000000026', '/products/buzo-est-02.jpg', 'Buzo EST', 1, false),
+  ('00000000-0000-0000-0000-000000000027', '/products/comme-des-fuckyou-hoodie.jpg', 'Comme Des Fückyöu Hoodie', 0, true),
 
   ('00000000-0000-0000-0000-000000000008', 'placeholder:REWORKED DENIM 01 · FRENTE', 'Reworked Denim 01 — Frente', 0, true),
   ('00000000-0000-0000-0000-000000000008', 'placeholder:REWORKED DENIM 01 · DORSO', 'Reworked Denim 01 — Dorso', 1, false),
@@ -54,9 +59,16 @@ INSERT INTO piece_images (piece_id, url, alt, display_order, is_primary) VALUES
   ('00000000-0000-0000-0000-000000000018', '/pieces/cuadro-tetraptico-pop.jpg', 'Tetráptico Pop', 0, true),
   ('00000000-0000-0000-0000-000000000019', '/pieces/cuadro-pinceladas-color.jpg', 'Pinceladas Color', 0, true),
 
-  ('00000000-0000-0000-0000-000000000014', 'placeholder:ANILLO PLATA 01', 'Anillo Plata 01', 0, true),
-  ('00000000-0000-0000-0000-000000000015', 'placeholder:ANILLO SELLO 02', 'Anillo Sello 02', 0, true),
-  ('00000000-0000-0000-0000-000000000016', 'placeholder:COLGANTE ESTRELLA 03', 'Colgante Estrella 03', 0, true),
+  ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-rojo.jpg', 'Anillo Bloques — Rojo', 0, true),
+  ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-negro.jpg', 'Anillo Bloques — Negro', 1, false),
+  ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-blanco.jpg', 'Anillo Bloques — Blanco', 2, false),
+  ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-naranja.jpg', 'Anillo Bloques — Naranja', 3, false),
+  ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-amarillo.jpg', 'Anillo Bloques — Amarillo', 4, false),
+  ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-verde.jpg', 'Anillo Bloques — Verde', 5, false),
+  ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-azul.jpg', 'Anillo Bloques — Azul', 6, false),
+
+  ('00000000-0000-0000-0000-000000000025', '/pieces/anillo-bloques-plata.jpg', 'Anillo Liso — Plata', 0, true),
+  ('00000000-0000-0000-0000-000000000025', '/pieces/anillo-bloques-dorado.jpg', 'Anillo Liso — Dorado', 1, false),
 
   ('00000000-0000-0000-0000-000000000020', '/pieces/alfombra-01.jpg', 'Alfombra Bloques 01', 0, true),
   ('00000000-0000-0000-0000-000000000021', '/pieces/almohadon-01.jpg', 'Almohadón Bloques 02', 0, true),
