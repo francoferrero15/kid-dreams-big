@@ -24,7 +24,9 @@ INSERT INTO pieces (id, slug, name, piece_number, category, year, medium, descri
   ('00000000-0000-0000-0000-000000000019', 'pinceladas-color', 'PINCELADAS COLOR', '019', 'paintings', '2023', 'Acrílico sobre tela', 'Pinceladas verticales en paleta saturada, ritmo tipo código de barras.', false, '2023-06-05T00:00:00Z'),
 
   ('00000000-0000-0000-0000-000000000014', 'anillo-bloques', 'ANILLO BLOQUES', '014', 'jewelry', '2024', 'Plata 925 — esmalte de color', 'Anillo de plata 925 con bloques de esmalte de color. Mismo diseño, seis colores — elegí uno en la galería.', true, '2024-08-01T00:00:00Z'),
-  ('00000000-0000-0000-0000-000000000025', 'anillo-liso', 'ANILLO LISO', '025', 'jewelry', '2024', 'Plata 925 — plata, blanco o baño dorado', 'Mismo anillo sin los bloques de color, en plata, blanco o baño dorado.', false, '2024-08-01T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000025', 'anillo-plata', 'ANILLO PLATA', '025', 'jewelry', '2024', 'Plata 925', 'Mismo anillo sin los bloques de color, en plata.', false, '2024-08-01T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000028', 'anillo-blanco', 'ANILLO BLANCO', '028', 'jewelry', '2024', 'Plata 925 — esmalte blanco', 'Mismo anillo sin los bloques de color, en blanco.', false, '2024-08-01T00:00:00Z'),
+  ('00000000-0000-0000-0000-000000000029', 'anillo-dorado', 'ANILLO DORADO', '029', 'jewelry', '2024', 'Plata 925 — baño dorado', 'Mismo anillo sin los bloques de color, en baño dorado.', false, '2024-08-01T00:00:00Z'),
 
   ('00000000-0000-0000-0000-000000000020', 'alfombra-bloques-01', 'ALFOMBRA BLOQUES 01', '020', 'objects', '2024', 'Lana — tejido en bloques de color', 'Alfombra tejida en bloques de color, paleta crudo, celeste y bordó con detalle en negro. Flecos en los laterales.', true, '2024-06-01T00:00:00Z'),
   ('00000000-0000-0000-0000-000000000021', 'almohadon-bloques-02', 'ALMOHADÓN BLOQUES 02', '021', 'objects', '2024', 'Lana bordada — misma paleta que la Alfombra Bloques 01', 'Almohadón a juego con la alfombra, terminación de borde festoneado.', true, '2024-06-01T00:00:00Z'),
@@ -67,8 +69,9 @@ INSERT INTO piece_images (piece_id, url, alt, display_order, is_primary) VALUES
   ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-verde.jpg', 'Anillo Bloques — Verde', 5, false),
   ('00000000-0000-0000-0000-000000000014', '/pieces/anillo-bloques-azul.jpg', 'Anillo Bloques — Azul', 6, false),
 
-  ('00000000-0000-0000-0000-000000000025', '/pieces/anillo-bloques-plata.jpg', 'Anillo Liso — Plata', 0, true),
-  ('00000000-0000-0000-0000-000000000025', '/pieces/anillo-bloques-dorado.jpg', 'Anillo Liso — Dorado', 1, false),
+  ('00000000-0000-0000-0000-000000000025', '/pieces/anillo-bloques-plata.jpg', 'Anillo Plata', 0, true),
+  ('00000000-0000-0000-0000-000000000028', '/pieces/anillo-bloques-blanco.jpg', 'Anillo Blanco', 0, true),
+  ('00000000-0000-0000-0000-000000000029', '/pieces/anillo-bloques-dorado.jpg', 'Anillo Dorado', 0, true),
 
   ('00000000-0000-0000-0000-000000000020', '/pieces/alfombra-01.jpg', 'Alfombra Bloques 01', 0, true),
   ('00000000-0000-0000-0000-000000000021', '/pieces/almohadon-01.jpg', 'Almohadón Bloques 02', 0, true),
